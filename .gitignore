@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.pio/
+.hardware/
+.env*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
